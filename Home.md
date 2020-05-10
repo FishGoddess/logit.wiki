@@ -1,1 +1,1 @@
-Welcome to the logit wiki!
+1. [How To Use Customized Handlers In Config File](https://github.com/FishGoddess/logit/wiki/1.-How-To-Use-Customized-Handlers-In-Config-File)
